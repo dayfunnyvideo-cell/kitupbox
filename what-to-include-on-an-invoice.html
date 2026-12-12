@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What to Include on an Invoice (With Example) | KitUpBox</title>
+<meta name="description" content="A simple guide to what an invoice should include, with an example, tips to get paid on time and common mistakes.">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+:root { --bg:#f8fafc; --card:#fff; --border:#e2e8f0; --primary:#3b82f6; --purple:#8b5cf6; --text:#1e293b; --muted:#64748b; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); line-height: 1.6; font-size: 15px; }
+.header { background:#fff; border-bottom:1px solid var(--border); padding:12px 30px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:1000; box-shadow:0 1px 3px rgba(0,0,0,0.04); }
+.logo-area { display:flex; align-items:center; gap:10px; text-decoration:none; color:inherit; }
+.logo-icon { width:40px; height:40px; background:linear-gradient(135deg,#3b82f6,#8b5cf6); border-radius:10px; display:flex; align-items:center; justify-content:center; color:#fff; font-weight:700; font-size:20px; }
+.brand-name { font-size:1.1rem; font-weight:700; }
+.logo-text p { font-size:0.68rem; color:var(--muted); }
+.nav { display:flex; gap:22px; align-items:center; }
+.nav a { color:var(--muted); text-decoration:none; font-size:0.9rem; font-weight:500; }
+.nav a:hover, .nav a.on { color:var(--primary); }
+.breadcrumb { max-width:780px; margin:0 auto; padding:20px 20px 0; font-size:0.85rem; color:var(--muted); }
+.breadcrumb a { color:var(--primary); text-decoration:none; }
+.breadcrumb span { margin:0 8px; }
+.post { max-width:780px; margin:0 auto; padding:10px 20px 20px; }
+.post-head { text-align:center; padding:22px 0 10px; }
+.tag { display:inline-block; font-size:0.72rem; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:var(--primary); margin-bottom:12px; }
+.post-head h1 { font-size:2.1rem; line-height:1.2; font-weight:800; margin-bottom:12px; }
+.meta { font-size:0.85rem; color:var(--muted); }
+.lead { font-size:1.05rem; color:var(--muted); margin:22px 0 6px; }
+.post h2 { font-size:1.45rem; font-weight:700; margin:34px 0 12px; }
+.post h3 { font-size:1.1rem; font-weight:700; margin:22px 0 8px; }
+.post p { margin-bottom:14px; line-height:1.8; font-size:0.98rem; }
+.post ul, .post ol { margin:12px 0 18px 24px; font-size:0.98rem; }
+.post li { margin-bottom:8px; line-height:1.7; }
+.post a { color:var(--primary); }
+.formula { background:#fff; border:1px solid var(--border); border-left:4px solid var(--primary); border-radius:0 10px 10px 0; padding:14px 18px; margin:14px 0 16px; font-weight:600; overflow-x:auto; }
+.example { background:#eff6ff; border-radius:10px; padding:14px 18px; margin:14px 0 18px; font-size:0.95rem; }
+.tw { overflow-x:auto; margin:14px 0 20px; border:1px solid var(--border); border-radius:10px; background:#fff; }
+table { border-collapse:collapse; width:100%; min-width:360px; font-size:0.93rem; }
+th, td { text-align:left; padding:10px 16px; border-bottom:1px solid var(--border); }
+tr:last-child td { border-bottom:0; }
+th { background:#f1f5f9; font-size:0.78rem; text-transform:uppercase; letter-spacing:0.04em; color:var(--muted); }
+.cta { background:linear-gradient(135deg,#3b82f6,#8b5cf6); color:#fff; border-radius:14px; padding:26px; text-align:center; margin:34px 0; }
+.cta h2 { color:#fff; margin:0 0 8px; font-size:1.3rem; }
+.cta p { color:#fff; opacity:0.95; margin-bottom:16px; }
+.cta a.btn { display:inline-block; background:#fff; color:#1d4ed8; font-weight:700; text-decoration:none; padding:12px 26px; border-radius:10px; }
+.faq h3 { margin-top:20px; }
+.note { font-size:0.82rem; color:var(--muted); border-top:1px solid var(--border); padding-top:14px; margin-top:30px; }
+.more { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-top:12px; }
+.more a { background:#fff; border:1px solid var(--border); border-radius:12px; padding:14px 16px; text-decoration:none; color:var(--text); font-weight:600; font-size:0.92rem; }
+.more a:hover { border-color:var(--primary); color:var(--primary); }
+.footer { background:#fff; border-top:1px solid var(--border); padding:40px 30px 25px; margin-top:40px; }
+.footer-inner { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1.5fr 1fr 1fr 1fr; gap:30px; margin-bottom:30px; }
+.footer h4 { font-size:0.95rem; margin-bottom:15px; font-weight:700; }
+.footer a { font-size:0.85rem; color:var(--muted); text-decoration:none; display:block; margin-bottom:8px; }
+.footer a:hover { color:var(--primary); }
+.footer-bottom { max-width:1100px; margin:0 auto; padding-top:20px; border-top:1px solid var(--border); text-align:center; font-size:0.8rem; color:var(--muted); }
+@media (max-width:900px) { .nav { display:none; } .footer-inner { grid-template-columns:1fr 1fr; } }
+@media (max-width:600px) { .header { padding:10px 15px; } .post-head h1 { font-size:1.6rem; } .post h2 { font-size:1.25rem; } .footer-inner { grid-template-columns:1fr; } .cta { padding:22px 16px; } }
+</style>
+<link rel="canonical" href="https://kitupbox.onrender.com/what-to-include-on-an-invoice.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "What to Include on an Invoice (With Example)", "description": "A simple guide to what an invoice should include, with an example, tips to get paid on time and common mistakes.", "mainEntityOfPage": "https://kitupbox.onrender.com/what-to-include-on-an-invoice.html", "datePublished": "2026-12-11", "author": {"@type": "Organization", "name": "KitUpBox"}, "publisher": {"@type": "Organization", "name": "KitUpBox"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need an invoice number?", "acceptedAnswer": {"@type": "Answer", "text": "It is not just a nicety. A unique number makes each invoice easy to find, track and refer to when a client pays or asks a question."}}, {"@type": "Question", "name": "What does Net 30 mean?", "acceptedAnswer": {"@type": "Answer", "text": "Net 30 means the full payment is due 30 days after the invoice date. You can choose other terms, such as Net 15 or due on receipt."}}, {"@type": "Question", "name": "Can I charge a late fee?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you agreed to it, for example in a contract, and the rules in your area allow it. Check your agreement and local rules, or ask a professional."}}]}]}</script>
+</head>
+<body>
+<header class="header">
+  <a href="/" class="logo-area"><div class="logo-icon">K</div><div class="logo-text"><div class="brand-name">KitUpBox</div><p>Tools for a Smarter You</p></div></a>
+  <nav class="nav"><a href="/">Home</a><a href="/#popular">Tools</a><a href="/#categories">Categories</a><a href="/blog.html" class="on">Blog</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav>
+</header>
+<div class="breadcrumb"><a href="/">Home</a><span>›</span><a href="/blog.html">Blog</a><span>›</span>What to Include on an Invoice</div>
+<article class="post">
+  <div class="post-head">
+    <div class="tag">Business</div>
+    <h1>What to Include on an Invoice (With Example)</h1>
+    <div class="meta">5 min read · Dec 11, 2026</div>
+  </div>
+  <p class="lead">A clear invoice helps you get paid faster. This guide lists what to put on an invoice, shows a simple example, and gives tips to avoid common problems.</p>
+  <h2>What to include</h2>
+  <ul>
+    <li><strong>The word "Invoice"</strong> and a unique <strong>invoice number</strong>.</li>
+    <li><strong>Invoice date</strong> and <strong>due date</strong>.</li>
+    <li><strong>Your details:</strong> name or business name, address, email or phone.</li>
+    <li><strong>Client details:</strong> name or company and address.</li>
+    <li><strong>Description of work:</strong> what you did or sold, with dates if useful.</li>
+    <li><strong>Quantity and price</strong> for each line.</li>
+    <li><strong>Subtotal, taxes (if they apply), discounts and the total due.</strong></li>
+    <li><strong>Payment instructions:</strong> how and where to pay.</li>
+    <li><strong>Payment terms:</strong> for example Net 30, and any late fee you agreed on.</li>
+  </ul>
+
+  <h2>A simple example</h2>
+  <div class="tw"><table>
+    <tr><th>Item</th><th>Qty</th><th>Price</th><th>Amount</th></tr>
+    <tr><td>Website design work (hours)</td><td>10</td><td>$50.00</td><td>$500.00</td></tr>
+    <tr><td>Stock images</td><td>1</td><td>$120.00</td><td>$120.00</td></tr>
+    <tr><td colspan="3"><strong>Total due</strong></td><td><strong>$620.00</strong></td></tr>
+  </table></div>
+  <p>10 hours × $50 = $500. Add $120 for the images and the total is $620. Add tax only if it applies to your work and your area.</p>
+
+  <h2>Tips to get paid on time</h2>
+  <ul>
+    <li>Send the invoice as soon as the work is done.</li>
+    <li>State the due date clearly, and use simple payment terms.</li>
+    <li>Give an easy way to pay and include any details the client needs.</li>
+    <li>Keep a copy of every invoice for your records.</li>
+    <li>Follow up politely if a payment is late.</li>
+  </ul>
+
+  <h2>Common mistakes</h2>
+  <ul>
+    <li>Missing or repeated invoice numbers.</li>
+    <li>Vague descriptions such as "services".</li>
+    <li>No due date, so the client does not know when to pay.</li>
+    <li>Wrong totals. Always check the math.</li>
+  </ul>
+  <div class="cta">
+    <h2>Make an invoice in minutes</h2>
+    <p>Fill in the details, see a live preview, then print or save it as a PDF.</p>
+    <a class="btn" href="/invoice-generator.html">Open the Invoice Generator</a>
+  </div>
+  <div class="faq">
+    <h2>Frequently asked questions</h2>
+    <h3>Do I need an invoice number?</h3>
+    <p>It is not just a nicety. A unique number makes each invoice easy to find, track and refer to when a client pays or asks a question.</p>
+    <h3>What does Net 30 mean?</h3>
+    <p>Net 30 means the full payment is due 30 days after the invoice date. You can choose other terms, such as Net 15 or due on receipt.</p>
+    <h3>Can I charge a late fee?</h3>
+    <p>Only if you agreed to it, for example in a contract, and the rules in your area allow it. Check your agreement and local rules, or ask a professional.</p>
+  </div>
+  <h2>More free tools</h2>
+  <div class="more"><a href="/invoice-generator.html">Invoice Generator</a><a href="/hourly-to-salary-calculator.html">Hourly to Salary Calculator</a><a href="/percentage-calculator.html">Percentage Calculator</a></div>
+  <p class="note">This article is general information, not legal or tax advice. Invoice and tax rules differ by place and type of work, so ask a professional if you are unsure.</p>
+</article>
+<footer class="footer">
+  <div class="footer-inner">
+    <div><a href="/" class="logo-area" style="margin-bottom:12px;"><div class="logo-icon">K</div><div class="logo-text"><div class="brand-name">KitUpBox</div><p>Tools for a Smarter You</p></div></a><p style="font-size:0.85rem;color:var(--muted);">Free online tools for everyone.</p></div>
+    <div><h4>Quick Links</h4><a href="/">Home</a><a href="/blog.html">Blog</a><a href="/about.html">About Us</a><a href="/contact.html">Contact Us</a></div>
+    <div><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a></div>
+    <div><h4>Popular Tools</h4><a href="/pdf-merger.html">PDF Merger</a><a href="/image-to-pdf.html">Image to PDF</a><a href="/bmi-calculator.html">BMI Calculator</a></div>
+  </div>
+  <div class="footer-bottom">© 2026 KitUpBox. All rights reserved.</div>
+</footer>
+</body>
+</html>
